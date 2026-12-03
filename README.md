@@ -207,6 +207,7 @@ This list aims to:
 
 - [awesome-ros2](https://github.com/fkromer/awesome-ros2) — General ROS2 resources
 - [awesome-robotic-tooling](https://github.com/Ly0n/awesome-robotic-tooling) — Industrial robotics tools
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual guide to robotics sensors, ROS 2 software and simulation
 - [awesome-micro-ros-projects](https://github.com/kaiaai/awesome-micro-ros-projects) — micro-ROS projects
 
 ---
